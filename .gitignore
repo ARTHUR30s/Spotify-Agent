@@ -1,0 +1,46 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+tokens.json
+cooldown.json
+
+# SQLite state & logs
+agent_state.db
+agent_state.db-journal
+agent_state.db-wal
+agent_state.db-shm
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+agent.log
+*.log
+*.log.*
+
+# Python environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated runtime artifacts & personal data
+covers/
+backups/
+FOLDER_BLUEPRINT.md
+state/
+exports/
+diary/
+briefings/
+eval_reports/
+data/extended_history/
+
+# Local watchlists (keep only *.example.json tracked)
+watchlists/*.json
+!watchlists/*.example.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{"track_id": "eval_001", "title": "Blinding Lights", "artist": "The Weeknd", "expected_genre": "Pop", "tags": ["synth-pop", "pop", "80s"], "boundary_note": "R&B artist, synth-pop track"}
+{"track_id": "eval_002", "title": "Redbone", "artist": "Childish Gambino", "expected_genre": "R&B & Soul", "tags": ["funk", "soul", "r&b"], "boundary_note": "Rapper performing funk/neo-soul"}
+{"track_id": "eval_003", "title": "Do I Wanna Know?", "artist": "Arctic Monkeys", "expected_genre": "Rock & Indie", "tags": ["indie rock", "rock", "alternative"], "boundary_note": "Indie rock crossover"}
+{"track_id": "eval_004", "title": "HUMBLE.", "artist": "Kendrick Lamar", "expected_genre": "Hip-Hop & Rap", "tags": ["hip-hop", "rap"], "boundary_note": "Core hip-hop anchor"}
+{"track_id": "eval_005", "title": "Apocalypse", "artist": "Cigarettes After Sex", "expected_genre": "Rock & Indie", "tags": ["dream pop", "indie", "ambient"], "boundary_note": "Indie vs chill boundary"}
+{"track_id": "eval_006", "title": "Tum Hi Ho", "artist": "Arijit Singh", "expected_genre": "Hindi & Desi", "tags": ["bollywood", "hindi", "romance"], "boundary_note": "Core Hindi anchor"}
+{"track_id": "eval_007", "title": "295", "artist": "Sidhu Moose Wala", "expected_genre": "Hindi & Desi", "tags": ["punjabi", "desi hip-hop", "indian"], "boundary_note": "Punjabi/Desi hip-hop vs Hip-Hop & Rap"}
+{"track_id": "eval_008", "title": "Stroker", "artist": "Sample Chill Artist", "expected_genre": "Electronic & Chill", "tags": ["lo-fi", "ambient", "instrumental"], "boundary_note": "Starter template lo-fi track"}
+{"track_id": "eval_009", "title": "SICKO MODE", "artist": "Travis Scott", "expected_genre": "Hip-Hop & Rap", "tags": ["trap", "hip-hop", "rap"], "boundary_note": "Melodic trap vs R&B"}
+{"track_id": "eval_010", "title": "Pink + White", "artist": "Frank Ocean", "expected_genre": "R&B & Soul", "tags": ["r&b", "neo-soul", "soul"], "boundary_note": "Alt-R&B vs Pop"}
+{"track_id": "eval_011", "title": "Midnight City", "artist": "M83", "expected_genre": "Electronic & Chill", "tags": ["electronic", "synthwave", "indie"], "boundary_note": "Electronic vs indie pop boundary"}
+{"track_id": "eval_012", "title": "Excuses", "artist": "AP Dhillon", "expected_genre": "Hindi & Desi", "tags": ["punjabi", "pop", "desi"], "boundary_note": "Punjabi pop vs Pop boundary"}

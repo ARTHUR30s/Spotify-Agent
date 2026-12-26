@@ -1,0 +1,52 @@
+{
+  "app_keywords": {
+    "call_active": ["discord", "zoom", "teams", "ms-teams", "slack"],
+    "coding": ["code.exe", "pycharm", "cursor", "windowsterminal", "powershell", "wt.exe"],
+    "gaming": ["steam", "cyberpunk", "death stranding", "gta", "elden ring", "valorant"]
+  },
+  "rules": [
+    {
+      "name": "Voice or Video Call",
+      "priority": 100,
+      "when": { "app_category": "call_active" },
+      "playlist": "",
+      "mood": "pause_or_mute",
+      "action": "pause_if_control"
+    },
+    {
+      "name": "Coding Deep Focus",
+      "priority": 20,
+      "when": { "app_category": "coding" },
+      "playlist": "Neon Pulse · Electronic & Chill",
+      "mood": "low-lyric focus",
+      "action": "suggest"
+    },
+    {
+      "name": "Gaming Session",
+      "priority": 30,
+      "when": { "app_category": "gaming" },
+      "playlist": "On Loop · Rotation",
+      "_options": [
+        "Replace with any favorite gaming or soundtrack playlist name"
+      ],
+      "mood": "soundtrack & high energy",
+      "action": "suggest"
+    },
+    {
+      "name": "Rainy Evening",
+      "priority": 25,
+      "when": { "weather_bucket": "rainy", "time_of_day": "evening" },
+      "playlist": "Velvet Hours · R&B",
+      "mood": "rainy late-night warmth",
+      "action": "suggest"
+    },
+    {
+      "name": "Exam or Deadline Focus",
+      "priority": 40,
+      "when": { "calendar_state": "busy_focus" },
+      "playlist": "Neon Pulse · Electronic & Chill",
+      "mood": "steady instrumental focus",
+      "action": "suggest"
+    }
+  ]
+}

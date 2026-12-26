@@ -1,0 +1,13 @@
+{
+  "_comment": "Copy to watchlists/matchday.json and customize with your teams, playlist names, and fixture timestamps (or set MATCHDAY_CALENDAR_ICS_PATH in .env).",
+  "teams": [
+    {
+      "name": "Example FC",
+      "pre_match_playlist": "Concrete Verse · Hip-Hop",
+      "halftime_playlist": "On Loop · Rotation",
+      "win_playlist": "Gloss & Stereo · Pop",
+      "cooldown_playlist": "Velvet Hours · R&B"
+    }
+  ],
+  "fixtures": []
+}
